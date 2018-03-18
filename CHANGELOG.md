@@ -1,1 +1,1 @@
-- Introducción de persistencia de base de datos
+- Introducción de persistencia y acceso a base de datos
